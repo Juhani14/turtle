@@ -1,0 +1,1 @@
+suoritettu git init 04.07.26
